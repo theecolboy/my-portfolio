@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Stephen Ndungu Kamande - send a message, connect on social media, or get in touch for collaborations">
+    <title>Contact | Stephen Ndungu Kamande</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+</head>
+<body>
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar-container">
+            <a href="index.html" class="logo" aria-label="Stephen Ndungu - Home">
+                STEPHEN NDUNGU
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                🌙
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h1 style="text-align: center; margin-bottom: 1rem;">Get In Touch</h1>
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 3rem; color: var(--text-secondary);">
+                Interested in working together or have a question? I'd love to hear from you.
+                Fill out the form below and I'll get back to you as soon as possible.
+            </p>
+
+            <div class="grid grid-2" style="gap: 4rem; align-items: start;">
+                <!-- Contact Form -->
+                <div>
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Full Name <span aria-label="required">*</span></label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                class="form-control"
+                                placeholder="Enter your full name"
+                                required
+                                aria-required="true"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address <span aria-label="required">*</span></label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                class="form-control"
+                                placeholder="your.email@example.com"
+                                required
+                                aria-required="true"
+                            >
+                        </div>
+
+<div class="form-group">
+    <label for="phone">Phone Number</label>
+    <input
+        type="tel"
+        id="phone"
+        name="phone"
+        class="form-control"
+        placeholder="+254 759 810 269"
+    >
+    <small style="color: var(--text-light);">Optional - include country code</small>
+</div>
+
+                        <fieldset>
+                            <legend>Subject <span aria-label="required">*</span></legend>
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <select id="subject" name="subject" class="form-control" required aria-required="true">
+                                    <option value="">Select a subject...</option>
+                                    <option value="project">Project Inquiry</option>
+                                    <option value="collaboration">Collaboration</option>
+                                    <option value="job">Job Opportunity</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </fieldset>
+
+                        <div class="form-group">
+                            <label for="message">Your Message <span aria-label="required">*</span></label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                class="form-control"
+                                placeholder="Tell me about your project or question... (minimum 50 characters)"
+                                required
+                                aria-required="true"
+                                minlength="50"
+                            ></textarea>
+                            <small id="message-hint" style="color: var(--text-light);">
+                                Minimum 50 characters (<span id="char-count">0</span>/50)
+                            </small>
+                        </div>
+
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                            <label for="newsletter">Subscribe to my newsletter for updates on projects and tech tips</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <div class="card">
+                        <h2 style="margin-bottom: 1.5rem;">Contact Information</h2>
+
+                        <div style="margin-bottom: 2rem;">
+                            <h3 style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem;">
+                                📍 Location
+                            </h3>
+                            <p style="margin-bottom: 0;">Kenya, East Africa</p>
+                            <p style="color: var(--text-light); font-size: 0.875rem;">Timezone: EAT (UTC+3)</p>
+                        </div>
+
+                        <div style="margin-bottom: 2rem;">
+                            <h3 style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem;">
+                                📱 Phone
+                            </h3>
+                            <p>
+                                <a href="tel:+254759810269">+254 759 810 269</a>
+                            </p>
+                        </div>
+
+                        <div style="margin-bottom: 2rem;">
+                            <h3 style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem;">
+                                📧 Email
+                            </h3>
+                            <p>
+                                <a href="mailto:stephenndungu@example.com">stephenndungu@example.com</a>
+                            </p>
+                        </div>
+
+                        <div style="margin-bottom: 2rem;">
+                            <h3 style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem;">
+                                📱 Social Media
+                            </h3>
+                        <ul style="list-style: none;">
+                            <li style="margin-bottom: 0.75rem;">
+                                <a href="https://www.tiktok.com/@theecolboykenya" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 0.5rem;">
+                                    <span>TikTok: @theecolboykenya</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/p/C-_2G_dK8fl/" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 0.5rem;">
+                                    <span>Instagram: @colboykenya</span>
+                                </a>
+                            </li>
+                        </ul>
+                        </div>
+
+                        <div>
+                            <h3 style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem;">
+                                💬 availability
+                            </h3>
+                            <p>Currently available for:</p>
+                            <ul style="list-style: disc; padding-left: 1.25rem; margin-top: 0.5rem;">
+                                <li>Freelance projects</li>
+                                <li>Collaborations</li>
+                                <li>Full-time opportunities</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>Stephen Ndungu Kamande</h3>
+                    <p>Creative Developer from Kenya passionate about building digital experiences.</p>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Connect</h3>
+                        <ul style="list-style: none;">
+                            <li><a href="https://www.tiktok.com/@theecolboykenya" target="_blank" rel="noopener noreferrer">TikTok: @theecolboykenya</a></li>
+                            <li><a href="https://www.instagram.com/p/C-_2G_dK8fl/" target="_blank" rel="noopener noreferrer">Instagram: @colboykenya</a></li>
+                            <li><a href="tel:+254759810269">📞 +254 759 810 269</a></li>
+                        </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Stephen Ndungu Kamande. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCROLL TO TOP BUTTON ===== -->
+    <button id="scroll-top" class="scroll-top" aria-label="Scroll to top">
+        ↑
+    </button>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="js/script.js"></script>
+
+    <!-- ===== FORM CHARACTER COUNTER ===== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const messageField = document.getElementById('message');
+            const charCount = document.getElementById('char-count');
+
+            if (messageField && charCount) {
+                messageField.addEventListener('input', () => {
+                    const length = messageField.value.length;
+                    charCount.textContent = length;
+                    if (length >= 50) {
+                        charCount.style.color = 'var(--success-color)';
+                    } else {
+                        charCount.style.color = 'var(--text-light)';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
