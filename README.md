@@ -91,14 +91,20 @@ This site follows accessibility best practices:
 
 ## 🌐 Deployment
 
-✅ **Live Site:** [https://theecolboy.github.io/my-portfolio/](https://theecolboy.github.io/my-portfolio/)
+### GitHub Pages (Live URL)
 
-Ready to deploy to GitHub Pages! Simply:
+**✅ LIVE AT:** https://theecolboy.github.io/my-portfolio/
 
-1. Push this repository to GitHub
-2. Go to Settings → Pages
-3. Set source to `main` branch (or `docs/` folder)
-4. Your site will be live at `https://yourusername.github.io/repository-name/`
+**If you see 404, follow these steps:**
+
+1. Go to: https://github.com/theecolboy/my-portfolio/settings/pages
+2. Under **Source**, select **"Deploy from a branch"**
+3. Branch: select `main` → Folder: `/(root)`
+4. Click **Save**
+5. Wait 2-5 minutes for deployment
+6. Visit: https://theecolboy.github.io/my-portfolio/
+
+**Detailed instructions:** See [DEPLOY.md](./DEPLOY.md)
 
 ## 📝 Customization
 
