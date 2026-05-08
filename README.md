@@ -91,6 +91,8 @@ This site follows accessibility best practices:
 
 ## 🌐 Deployment
 
+✅ **Live Site:** [https://theecolboy.github.io/my-portfolio/](https://theecolboy.github.io/my-portfolio/)
+
 Ready to deploy to GitHub Pages! Simply:
 
 1. Push this repository to GitHub
@@ -123,6 +125,13 @@ Key concepts covered:
 ## ⚖️ License
 
 This project is provided as-is for educational and personal use.
+
+---
+
+## 🔗 Live Demo
+
+**View the live portfolio:**  
+[https://theecolboy.github.io/my-portfolio/](https://theecolboy.github.io/my-portfolio/)
 
 ---
 
